@@ -1,36 +1,123 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🧠📘 EbauX --- Preparate para la EBAU
 
-## Getting Started
+EbauX es una plataforma web diseñada para ayudar a estudiantes,
+profesores y colaboradores a **preparar y gestionar recursos de la EBAU
+(Evaluación del Bachillerato para el Acceso a la Universidad)** de forma
+unificada, moderna y eficiente.
 
-First, run the development server:
+------------------------------------------------------------------------
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Objetivo General
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ofrecer un entorno digital completo donde el alumnado pueda practicar
+exámenes de años anteriores, crear simulacros personalizados y hacer
+seguimiento de su progreso académico, mientras los docentes y
+colaboradores gestionan contenido educativo y estadísticas.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+------------------------------------------------------------------------
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🧩 Funcionalidades Principales
 
-## Learn More
+### 👥 Sistema de Usuarios y Roles
 
-To learn more about Next.js, take a look at the following resources:
+EbauX cuenta con un sistema de inicio de sesión y registro con distintos
+niveles de acceso: 
+- **Administrador:** gestiona usuarios, contenido y estadísticas globales. 
+- **Staff / Supervisor:** controla calidad de exámenes y solicitudes. 
+- **Colaborador:** sube y revisa ejercicios por asignatura. 
+- **Profesor:** gestiona grupos, asignaturas y exámenes personalizados. 
+- **Alumno:** accede a material, genera simulacros y consulta su progreso.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+------------------------------------------------------------------------
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 📘 Consulta de Exámenes
 
-## Deploy on Vercel
+-   Búsqueda de exámenes por **universidad, asignatura y año**.
+-   Visualización directa de enunciados y soluciones.
+-   Descarga en PDF o visualización en pantalla.
+-   Filtros por tipo de prueba (ordinaria/extraordinaria).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+------------------------------------------------------------------------
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 🧮 Generador de Simulacros Personalizados
+
+-   Selecciona asignaturas y años para crear un examen a medida.
+-   Generación automática de ejercicios aleatorios de años anteriores.
+-   Cronómetro y sistema de autocorrección.
+-   Guardado de resultados para análisis de rendimiento.
+
+------------------------------------------------------------------------
+
+### 📊 Estadísticas y Seguimiento
+
+-   Historial de resultados personales.
+-   Media por asignatura y comparativas por comunidad autónoma.
+-   Panel de progreso general con gráficos dinámicos.
+-   Módulo de **orientación académica**: permite registrar las carreras
+    a las que aspira el alumno, ordenarlas por preferencia y vincularlas
+    a universidades específicas.
+
+------------------------------------------------------------------------
+
+### 🧠 Sistema de Registro Inteligente
+
+Formulario de registro dividido en tres pasos: 
+1. **Datos personales:** nombre, correo, contraseña, aceptación de políticas. 
+2. **Rol dinámico:** campos adaptados según el tipo de usuario (estudiante, profesor o colaborador). 
+3. **Aspiraciones académicas:** selección de carreras universitarias y preferencias.
+
+------------------------------------------------------------------------
+
+### 🛠️ Paneles Personalizados
+
+Cada tipo de usuario dispone de su propio **dashboard**: 
+- Alumno → exámenes, simulacros, progreso. 
+- Profesor → grupos, calificaciones, exámenes generados. 
+- Colaborador → revisión de ejercicios y material. 
+- Admin → gestión global y estadísticas.
+
+------------------------------------------------------------------------
+
+### 🔐 Seguridad y Backend
+
+-   Backend desarrollado en **Next.js + MongoDB (Mongoose)**.
+-   Hash de contraseñas con **bcrypt**.
+-   Validaciones exhaustivas por rol en el registro.
+-   Roles gestionados mediante control de acceso en el servidor.
+
+------------------------------------------------------------------------
+
+### 💅 Interfaz y Estilo
+
+-   Diseño responsive con **TailwindCSS**.
+-   Animaciones suaves con **Framer Motion**.
+-   Fondos dinámicos con degradados radiales.
+-   Paleta cromática principal: **indigo, sky y fuchsia.**
+
+------------------------------------------------------------------------
+
+## ⚙️ Tecnologías Utilizadas
+
+  Capa                   Tecnología
+  ---------------------- -----------------------------------------------------------
+  Frontend               Next.js 14, React, TypeScript, TailwindCSS, Framer Motion
+  Backend                Node.js, MongoDB (Mongoose)
+  Hosting                Vercel
+  Control de versiones   Git + GitHub
+  Autenticación          Next.js API Routes + bcrypt
+
+------------------------------------------------------------------------
+
+## 🌱 Futuras Mejoras
+
+-   Módulo de chat y tutorías en tiempo real.
+-   Integración con IA para generación automática de ejercicios.
+-   Sistema de insignias y recompensas.
+-   Exportación avanzada de resultados.
+
+------------------------------------------------------------------------
+
+## 📄 Licencia
+
+© 2025 EbauX. Todos los derechos reservados. Proyecto desarrollado por
+**PNNKamek** con fines educativos y académicos.
