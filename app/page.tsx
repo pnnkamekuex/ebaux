@@ -2,7 +2,6 @@ import Link from 'next/link';
 
 import AnimatedCounter from '@/app/components/AnimatedCounter';
 import BetaSignupForm from '@/app/components/BetaSignupForm';
-import { getLatestExams, getPlatformStats } from '@/lib/exams';
 
 const featureHighlights = [
   {
@@ -27,7 +26,6 @@ export const dynamic = 'force-dynamic';
 
 export default async function HomePage() {
   const currentYear = new Date().getFullYear();
-  const [latestExams, stats] = await Promise.all([getLatestExams(6), getPlatformStats()]);
 
   return (
     <>
@@ -75,10 +73,6 @@ export default async function HomePage() {
               </div>
               <ul className="hero-stats" aria-label="Cifras destacadas de Ebaux">
                 <li>
-                  <AnimatedCounter value={stats.exams || 0} suffix="+" />
-                  Exámenes subidos
-                </li>
-                <li>
                   <span>+6k</span>
                   Usuarios aprendiendo juntos
                 </li>
@@ -114,32 +108,6 @@ export default async function HomePage() {
                 Explora las incorporaciones recientes. Para ver el detalle de cada examen inicia sesión o crea tu cuenta y
                 desbloquea todo el contenido.
               </p>
-            </div>
-            <div className="exams-grid">
-              {latestExams.map((exam) => (
-                <article key={exam.id} className="exam-card">
-                  <header className="exam-header">
-                    <span className="exam-subject">{exam.subject}</span>
-                    <span className="exam-year">{exam.year}</span>
-                  </header>
-                  <div className="exam-rating" aria-label={`Valoración ${exam.difficulty} de 5`}>
-                    {Array.from({ length: 5 }).map((_, index) => (
-                      <span key={index} className={index < exam.difficulty ? 'filled' : ''}>
-                        ★
-                      </span>
-                    ))}
-                  </div>
-                  <div className="exam-meta">
-                    <span className={`status ${exam.resolved ? 'resolved' : 'pending'}`}>
-                      {exam.resolved ? 'Resuelto' : 'Sin resolver'}
-                    </span>
-                    <span className="exam-user">Por {exam.uploadedBy}</span>
-                  </div>
-                  <button className="btn btn-disabled" type="button" disabled>
-                    Ver examen · Inicia sesión
-                  </button>
-                </article>
-              ))}
             </div>
           </div>
         </section>

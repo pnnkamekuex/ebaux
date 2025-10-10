@@ -226,8 +226,7 @@ a:focus {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--color-secondary);
-  box-shadow: 12px 0 0 var(--color-accent);
+  background: var(--color-secondary);;
 }
 
 h1 {
