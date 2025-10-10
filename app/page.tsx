@@ -54,7 +54,6 @@ export default async function HomePage() {
           <nav className="main-nav" aria-label="Principal">
             <Link href="#examenes">Últimos exámenes</Link>
             <Link href="#funcionalidades">Funcionalidades</Link>
-            <Link href="#beta">Beta privada</Link>
           </nav>
           <div className="cta-group">
             <Link className="btn btn-outline" href="/login">
@@ -182,25 +181,6 @@ export default async function HomePage() {
                   <p>{feature.description}</p>
                 </article>
               ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="section highlight" id="beta">
-          <div className="container callout">
-            <div>
-              <h2>Apúntate a la beta privada</h2>
-              <p>
-                Sé de las primeras personas en probar las integraciones con Azure para subir exámenes y soluciones. Recibirás
-                invitaciones progresivas a medida que ampliemos la capacidad del entorno.
-              </p>
-            </div>
-            <div className="beta-form-wrapper">
-              <BetaSignupForm />
-              <div className="beta-links">
-                <Link href="/login">Ya tengo cuenta</Link>
-                <Link href="/register">Crear cuenta</Link>
-              </div>
             </div>
           </div>
         </section>
