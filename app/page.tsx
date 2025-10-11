@@ -107,11 +107,6 @@ export default async function HomePage() {
                 <li>Crea tu lista de exámenes favoritos.</li>
                 <li>Exámenes personalizados para tu clase.</li>
               </ul>
-              <div className="hero-card-foot">
-                <Link className="btn btn-outline" href="/beta">
-                  Solicita acceso a la beta
-                </Link>
-              </div>
             </div>
           </div>
         </section>
@@ -187,12 +182,14 @@ export default async function HomePage() {
       </main>
 
       <footer className="site-footer">
-        <div className="container">
-          <p>&copy; {currentYear} Ebaux. Un proyecto de PNNKamek.</p>
-          <nav aria-label="Secundario">
-            <Link href="#examenes">Últimos exámenes</Link>
-            <Link href="#funcionalidades">Características</Link>
-            <Link href="#beta">Beta privada</Link>
+        <div className="container footer-inner">
+          <p className="footer-copy">
+            &copy; {currentYear} Ebaux. Un proyecto de <span className="author">PNNKamek</span>.
+          </p>
+          <nav className="footer-nav" aria-label="Secundario">
+            <Link href="#examenes" className="footer-link">Últimos exámenes</Link>
+            <Link href="#funcionalidades" className="footer-link">Características</Link>
+            <Link href="#beta" className="footer-link">Beta privada</Link>
           </nav>
         </div>
       </footer>
